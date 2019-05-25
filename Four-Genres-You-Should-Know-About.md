@@ -1,0 +1,13 @@
+Oil paintings are one decoration to enhance your decor. Oil painting is an art form with terminology that may seem intimidating at first. To help you narrow your selection of pictures, this article will discuss different sorts of oil paintings that you might want to add to your [award-winning artist](https://www.body-art.lu) collection. Types we'll discuss include landscape, still life, and so forth.
+
+1. Landscape paintings: this category speaks for itself. Except for vague images in the background, humans and animals should not appear in the paintings. Keep the focus on the beautiful natural landscape. Pictures featuring the beach, lake, or coastline make an interesting subcategory of water landscape paintings. Other essential qualities distinguish landscape paintings, such as the use of light and color, and the particular genre, whether it is impressionism or naturalism.
+
+2. Portraiture: this painting style focuses on people, shown close up and realistically. A subtype is animal portraiture when the painting features a family pet or other non-human, also close up as a rule. Extreme styles are the exception because the concept is realism and great attention is paid to detailing the subtleties of facial structure, body composition, and the setting the subject poses in.
+
+3. Still Life: these oil paintings are close-range renditions of objects, often arranged on a table or other flat surface. Traditional subjects of still lives might include fruit, glassware, flowers, and other objects often arranged on a table. Like with portraiture, most still life painters focus on realistic details over impressionistic technique.
+
+4. Abstract: These types of oil painting don't specifically focus on just a bit of realism. Here, the artist in question tries to create an aesthetic balance between shapes and colors, for visual interest as well as communicating a mood or a feeling. There are many different styles of abstract art, so it is critical to attempt to match the color and visual appeal of the art to the rest of the decor in your home.
+
+Each Aboriginal person's totem and Dreamtime is determined by the place in the landscape where the mother feels the first signs of being pregnant. At this time the unborn child receives the spirit of the totemic ancestor. So, the child of a mother who feels the signs of being pregnant in the Utopia region of Australia will receive the dreaming of ancestors in this region, which reflects the spirit of this land.
+
+It does not matter if you desire original paintings or giclee copies, there are plenty of pieces available, and you will find something to match your taste. 
