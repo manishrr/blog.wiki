@@ -1,4 +1,4 @@
-For those who have not spent much time in the great heartland state of Iowa, you may not know just how progressive this seemingly little state is that sits in the center of our country. Iowa was the first state in the nation to legalize riverboat casinos in 1989 soon after that numerous [https://luckynikilink.com/baccarat/](https://luckynikilink.com/baccarat/) riverboat casinos popped up along the Iowa banks of the Mississippi and Missouri rivers.
+For those who have not spent much time in the great heartland state of Iowa, you may not know just how progressive this seemingly little state is that sits in the center of our country. Iowa was the first state in the nation to legalize riverboat casinos in 1989 soon after that numerous  [บาคาร่า](https://luckynikilink.com/baccarat/)  riverboat casinos popped up along the Iowa banks of the Mississippi and Missouri rivers.
 
 Riverboat gambling was revived and thriving in Iowa.
 
