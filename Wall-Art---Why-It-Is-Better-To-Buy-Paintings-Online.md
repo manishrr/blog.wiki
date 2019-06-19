@@ -1,0 +1,13 @@
+If you have to decorate your home, one of the things you should look into is canvas wall art for your wall decor. Hanging paintings in your living room, dining room and foyer can immediately make your home more lively and look completely decorated. Instead of searching for [diamond painting](https://colorelaxation.com/collections/all-diamond-paintings) at your local art galleries, there is an easier way to look for them through the Internet.
+
+Surfing for artwork online can save you time, effort and money because you don't have to leave your house to find what you need. Another benefit to searching for paintings on the net is you get to see hundreds of artwork to choose from. Art galleries in your town will only have a few pieces, they may also be more expensive because there are gallery fees that are padded on the price of each artwork.
+
+Canvas wall art sold online are bought either from the artist directly or through a website that hosts work for the artist. Online art stores don't pay rent for a commercial space and do not have to pay wage to employees or sales people. Another benefit to buying online is the fact that your purchase will be delivered to your doorstep.
+
+If you buy paintings at art galleries, you will need a vehicle to transport the artwork to your home. You may also have to spend for packing the painting safely to avoid damage. If you are buying an over-sized canvas, then you will incur additional fees for people to carry that huge canvas into your car and then later, into your home. If you are buying a huge over-sized painting, you may need to rent a bigger vehicle.
+
+Online art stores can have any painting delivered to your doorstep and if you are home, you could even ask the mailman to place the package inside your home. Some stores on the net also deliver for free. It is really more practical to look for and buy canvas wall art from the comforts of your home by making a few clicks on your computer.
+
+When you search for artwork from the Web, you have the advantage and the time to compare paintings and prices. You can bookmark some websites and save photos of the paintings on your PC and take your time to view them again the next day or a week later. You don't have to feel pressured to buy canvas wall art immediately.
+
+Payment is also easy and safe with a credit card or an alternative online payment system like PayPal. Before you purchase a painting, make sure that you have chosen something that will go with your interior decor and color theme. Take measurements before searching for them so you can skip those that don't have the right size. Always buy art from a website with a secure payment system. 
