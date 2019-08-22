@@ -1,3 +1,4 @@
+![](https://i.imgur.com/jiNZnT4.png)
 
 Water mats square measure typically confused for pool mats. Some scrupulous consumers [Floating Mats](https://floatingmats.com/) might want to sell you a pool mat at the worth of a floating mat. If you discover a putative mat at a reasonably low worth, then don’t rush to shop for it.
 
